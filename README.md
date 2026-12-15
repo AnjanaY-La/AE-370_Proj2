@@ -53,7 +53,8 @@ Open Jupyter / VS Code in the repository root and run everyone's `.ipynb` notebo
    
 ## Contributions
 
-Anjana Yaramaka:  Estimated contribution: 20-25%
+Anjana Yaramaka: Stated and refined the reasoning for RK4 in methods. Developed the RK4 python as well
+as the baseline and complied all of the code into one cohesive python script. Participated actively in all team discussions and offered different ideas for certain aspects of the project. Estimated contribution: 20-25%
 
 Charlotte Damewood: Estimated contribution: 20–25%.
 
