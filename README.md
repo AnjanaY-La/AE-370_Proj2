@@ -51,18 +51,6 @@ Open Jupyter / VS Code in the repository root and run everyone's `.ipynb` notebo
 4. **Free-field open boundaries:** Models open-air propagation without ground or building-wall reflections.
 5. **Stratified layer contrast:** Uses $\varepsilon = \pm 0.10$ to make refractive and travel-time effects clearly observable over the simulation window.
    
-## Contributions
-
-Anjana Yaramaka: Stated and refined the reasoning for RK4 in methods. Developed the RK4 python as well
-as the baseline and complied all of the code into one cohesive python script. Participated actively in all team discussions and offered different ideas for certain aspects of the project. Estimated contribution: 20-25%
-
-Charlotte Damewood: Estimated contribution: 20–25%.
-
-Blanca Albuixech-Robinson: Implemented independent verification checks and step-refinement/convergence
-studies, error/energy diagnostics, and repository documentation while participating in all team discussions.
-Estimated contribution: 20–25%.
-
-Teagan Arndt: Developed the central parameters file that defined physical constants, modeling assumptions, and initial system conditions. Initiated the Word document, establishing layout and formatting prior to the final report. Conducted review of the code repository and document drafts to verify technical accuracy and ensured alignment between the written analysis and code output. Participated actively in all team discussions, focusing on clarifying project goals and identifying discrepancies. Estimated contribution: 20-25%.
 
 
 ## Generative AI
