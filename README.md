@@ -57,9 +57,11 @@ Anjana Yaramaka:  Estimated contribution: 20-25%
 
 Charlotte Damewood: Estimated contribution: 20–25%.
 
-Blanca Albuixech-Robinson: Estimated contribution: 20–25%.
+Blanca Albuixech-Robinson: mplemented independent verification checks and step-refinement/convergence
+studies, error/energy diagnostics, and repository documentation.
+Estimated contribution: 20–25%.
 
-Teagan Arndt: Estimated contribution: 20-25%.
+Teagan Arndt: Developed the central parameters file that defined physical constants, modeling assumptions, and initial system conditions. Initiated the Word document, establishing layout and formatting prior to the final report. Conducted review of the code repository and document drafts to verify technical accuracy and ensured alignment between the written analysis and code output. Participated actively in all team discussions, focusing on clarifying project goals and identifying discrepancies. Estimated contribution: 20-25%.
 
 
 ## Generative AI
