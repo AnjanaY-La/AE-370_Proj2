@@ -16,13 +16,13 @@ $$p_{tt} = c(y)^2 \,(p_{xx} + p_{yy}), \qquad p(x,y,0) = 0, \quad p_t(x,y,0) = 0
 
 ## Repository Structure
 
-- `parameters.ipynb` (Teagan) — Physical constants, ISA reference atmosphere at $95~\text{ft}$, `Params` dataclass, CFL/domain padding helpers, grid/initial-state builders, probe locations (`X_PROBES`, `Y_PROBES`), snapshot times, and overpressure/damage thresholds.
-- `model.ipynb` (Teagan) — Sound-speed profile `sound_speed`, smooth synthetic N-wave `p_in` and its time derivatives, vertical profile `altitude_profile`, `build_model`, right-hand-side operator `rhs`, and post-processing metrics (`load_metrics`, `damage_category`).
-- `rk4.ipynb` / `baseline.ipynb` (Anjana) — RK4 / time-stepping integration and baseline propagation run.
-- `verification.ipynb` (Blanca) — Analytical plane-wave verification in a uniform medium, 2D CFL check, standalone RK4 step check, relative $L_2$/$L_\infty$ error and discrete acoustic energy diagnostics, and `load_metrics` sanity checks.
-- `convergence.ipynb` (Blanca) — Grid and time-step refinement study computing relative $L_2$/$L_\infty$ errors, observed convergence rates, and log-log convergence plots.
-- `sweep.ipynb` (Charlotte) — Parameter/case sweeps across atmospheric sound-speed profiles (`uniform`, `fast_layer`, `slow_layer`) and study refinements.
-- `plots.ipynb` (Charlotte) — Generates report figures from saved simulation results.
+- `parameters.ipynb` — Physical constants, ISA reference atmosphere at $95~\text{ft}$, `Params` dataclass, CFL/domain padding helpers, grid/initial-state builders, probe locations (`X_PROBES`, `Y_PROBES`), snapshot times, and overpressure/damage thresholds.
+- `model.ipynb` — Sound-speed profile `sound_speed`, smooth synthetic N-wave `p_in` and its time derivatives, vertical profile `altitude_profile`, `build_model`, right-hand-side operator `rhs`, and post-processing metrics (`load_metrics`, `damage_category`).
+- `rk4.ipynb` / `baseline.ipynb` — RK4 / time-stepping integration and baseline propagation run.
+- `verification.ipynb` — Analytical plane-wave verification in a uniform medium, 2D CFL check, standalone RK4 step check, relative $L_2$/$L_\infty$ error and discrete acoustic energy diagnostics, and `load_metrics` sanity checks.
+- `convergence.ipynb` — Grid and time-step refinement study computing relative $L_2$/$L_\infty$ errors, observed convergence rates, and log-log convergence plots.
+- `sweep.ipynb` — Parameter/case sweeps across atmospheric sound-speed profiles (`uniform`, `fast_layer`, `slow_layer`) and study refinements.
+- `plots.ipynb` — Generates report figures from saved simulation results.
 
 ## Requirements & How to Run
 
@@ -35,13 +35,13 @@ $$p_{tt} = c(y)^2 \,(p_{xx} + p_{yy}), \qquad p(x,y,0) = 0, \quad p_t(x,y,0) = 0
 ### Execution Order
 Open Jupyter / VS Code in the repository root and run everyone's `.ipynb` notebooks in sequence (note that several notebooks invoke `%run` on earlier notebooks, so keep all `.ipynb` files in the same directory):
 
-1. `parameters.ipynb` (Teagan) — Defines physical constants, ISA reference values, `Params`, `BASE`, and `CASES`.
-2. `model.ipynb` (Teagan) — Defines the IBVP operators (`sound_speed`, `p_in`, `altitude_profile`, `build_model`, `rhs`) and `load_metrics`.
-3. `rk4.ipynb` / `baseline.ipynb` (Anjana) — Runs the RK4 time-stepping integration and baseline case.
-4. `verification.ipynb` (Blanca) — Verifies the solver against the analytical plane-wave limit and checks CFL, energy, and load diagnostics.
-5. `convergence.ipynb` (Blanca) — Runs the grid and time-step refinement study and produces convergence tables and plots.
-6. `sweep.ipynb` (Charlotte) — Executes the parameter/atmospheric-layer sweeps (`uniform`, `fast_layer`, `slow_layer`).
-7. `plots.ipynb` (Charlotte) — Generates and saves the final overpressure slice and 2D contour figures for the report.
+1. `parameters.ipynb` — Defines physical constants, ISA reference values, `Params`, `BASE`, and `CASES`.
+2. `model.ipynb` — Defines the IBVP operators (`sound_speed`, `p_in`, `altitude_profile`, `build_model`, `rhs`) and `load_metrics`.
+3. `rk4.ipynb` / `baseline.ipynb` — Runs the RK4 time-stepping integration and baseline case.
+4. `verification.ipynb` — Verifies the solver against the analytical plane-wave limit and checks CFL, energy, and load diagnostics.
+5. `convergence.ipynb` — Runs the grid and time-step refinement study and produces convergence tables and plots.
+6. `sweep.ipynb` — Executes the parameter/atmospheric-layer sweeps (`uniform`, `fast_layer`, `slow_layer`).
+7. `plots.ipynb` — Generates and saves the final overpressure slice and 2D contour figures for the report.
 
 ## Key Modeling Assumptions & Limitations
 
